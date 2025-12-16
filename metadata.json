@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Art Studio",
+  "description": "A professional AI image generator using Gemini 2.5 and 3 Pro models with curated high-quality prompt templates.",
+  "requestFramePermissions": []
+}
